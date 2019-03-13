@@ -5,6 +5,7 @@
 - client_name (이름) :  VARCHAR(16) NOT NULL
 - client_nickname (닉네임) :  VARCHAR(16) NOT NULL
 - profile_picture (프로필사진링크) :  VARCHAR(100)
+***
 **그룹** team table
 - **team_ID** (그룹ID) :  VARCHAR(16) NOT NULL
 - team_name (그룹명) :  VARCHAR(32) NOT NULL
