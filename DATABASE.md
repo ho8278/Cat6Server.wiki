@@ -31,3 +31,13 @@
 **투표 항목** vote_item table
 - **vote_item_name** (투표 항목 이름) : VARCHAR(32) NOT NULL
 - number_of_votes (득표수) : VARCHAR(8) NOT NULL
+
+
+### 관계테이블 추가(테이블 명은 편한걸로 바꿔서 ㄱㄱ)
+**소속인원** participate table  회원(1):그룹(*)
+**그룹일정** schedule table 그룹(1):일정(1)
+**채팅방 공지** chatnotice table 채팅방(1):공지(1)
+**채팅방 파일** chatfile table 채팅방(*):파일(*)
+**채팅방 투표** chatvote table 채팅방(*):투표제목(*)
+**투표항목현황** allvoteitem talbe 투표제목(1):항목(*)
+**그룹채팅방** 추가예정
