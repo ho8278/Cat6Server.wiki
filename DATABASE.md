@@ -32,7 +32,7 @@
 - vote_start_date (투표 시작 날짜) : DATETIME NOT NULL
 - vote_end_date (투표 종료 날짜) : DATETIME NOT NULL
 - vote_duplicate (중복 투표 여부) : BOOLEAN(TINYINT(1)) NOT NULL
-~ vote_chat_room_ID (투표가 속한 채팅방 ID)
+- ~ vote_chat_room_ID (투표가 속한 채팅방 ID)
 ***
 **투표 항목** vote_item table
 - **vote_item_name** (투표 항목 이름) : VARCHAR(32) NOT NULL
