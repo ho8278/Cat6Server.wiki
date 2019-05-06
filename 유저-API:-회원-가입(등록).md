@@ -1,0 +1,15 @@
+
+- 회원 정보 조회
+  - Comment: 파라매터로 전달 받은 정보로 회원 등록
+ - URL:
+      - /createClient?client_ID=client_ID&client_password=client_password&client_name=client_name&client_nickname=client_nickname&profile_picture=profile_picture
+  - Method: Post
+  - Parameter: 
+    - Required:
+      - client_ID: String,
+      - client_password: String,
+      - client_name: String,
+      - client_nickname: String,
+      - profile_picture: String
+    - Optional:
+  - Result:
