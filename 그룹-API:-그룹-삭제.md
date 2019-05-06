@@ -1,0 +1,11 @@
+
+- 그룹 삭제
+  - Comment: 파라매터로 전달 받은  team_ID 로 그룹 삭제
+ - URL:
+      - /deleteTeam?team_ID=team_ID
+  - Method: DELETE
+  - Parameter: 
+    - Required:
+      - team_ID: String
+    - Optional:
+  - Result:
