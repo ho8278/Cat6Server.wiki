@@ -1,0 +1,12 @@
+
+- 그룹 초대
+  - Comment: 파라매터로 전달 받은  client_ID, team_ID 로 그룹 초대
+ - URL:
+      - /inviteTeam?client_ID=client_ID&team_ID=team_ID
+  - Method: Post
+  - Parameter: 
+    - Required:
+      - client_ID: String
+      - team_ID: String
+    - Optional:
+  - Result:
