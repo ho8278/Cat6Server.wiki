@@ -1,0 +1,10 @@
+- 회원 탈퇴(삭제)
+  - Comment: 파라매터로 전달 받은 client_ID 로 회원 삭제
+ - URL:
+      - /deleteClient?client_ID=client_ID
+  - Method: Post
+  - Parameter: 
+    - Required:
+      - client_ID: String
+    - Optional:
+  - Result:
