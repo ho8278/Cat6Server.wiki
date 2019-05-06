@@ -1,0 +1,12 @@
+
+- 그룹 생성
+  - Comment: 파라매터로 전달 받은  정보로 그룺 생성
+ - URL:
+      - /createTeam?team_ID=team_ID&team_name=team_name
+  - Method: Post
+  - Parameter: 
+    - Required:
+      - team_ID: String
+      - team_name: String
+    - Optional:
+  - Result:
