@@ -1,0 +1,11 @@
+
+- 일정 정보 조회
+  - Comment: 파라매터로 전달 받은 schedule_ID 로 해당 일정 정보 삭제
+ - URL:
+      - /deleteSchedule?schedule_ID=schedule_ID
+  - Method: DELETE
+  - Parameter: 
+    - Required:
+      - schedule_ID: String
+    - Optional:
+  - Result:
