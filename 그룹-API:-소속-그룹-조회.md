@@ -11,7 +11,7 @@
   - Result:
 ```
 {
-	"result": "success",
+	"result": 200,
 	"data": [
 		{
 			"team_ID": String,
@@ -21,4 +21,5 @@
 }
 
 Fail
+        "result": 100
 ```
