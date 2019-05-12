@@ -6,7 +6,6 @@
   - Method: Post
   - Parameter: 
     - Required:
-      - team_ID: String
       - team_name: String
     - Optional:
   - Result:
