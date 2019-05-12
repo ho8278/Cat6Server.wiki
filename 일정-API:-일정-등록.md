@@ -3,7 +3,7 @@
   - Comment:
  - URL:
       - /setSchedule?schedule_start_date=schedule_start_date&schedule_end_date=schedule_end_date&schedule_contents=schedule_contents&schedule_team_ID=schedule_team_ID
-  - Method: GET
+  - Method: POST
   - Parameter: 
     - Required:
       - schedule_start_date: Date
