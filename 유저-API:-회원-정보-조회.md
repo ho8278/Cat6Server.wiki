@@ -11,7 +11,7 @@
   - Result:
 ```
 {
-	"result": "success",
+	"result": 200,
 	"data": [
 		{
 			"client_ID": String,
@@ -24,4 +24,5 @@
 }
 
 Fail
+	"result": 100
 ```
