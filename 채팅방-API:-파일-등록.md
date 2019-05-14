@@ -1,0 +1,13 @@
+
+- 파일 등록
+  - Comment: 파라매터로 전달 받은 정보로 해당 채팅방에 파일 등록
+ - URL:
+      - /registFile?file_link=file_link&file_name=file_name&chat_room_ID=chat_room_ID
+  - Method: Post
+  - Parameter: 
+    - Required:
+      - file_link: String,
+      - file_name: String,
+      - chat_room_ID: String // 해당 채팅방 ID
+    - Optional:
+  - Result:
