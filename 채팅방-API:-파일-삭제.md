@@ -1,0 +1,11 @@
+
+- 파일 삭제
+  - Comment: 파라매터로 전달 받은 file_link 로 파일 삭제
+ - URL:
+      - /deleteFile?file_link=file_link
+  - Method: DELETE
+  - Parameter: 
+    - Required:
+      - file_link: String
+    - Optional:
+  - Result:
