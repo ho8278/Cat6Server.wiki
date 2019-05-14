@@ -9,12 +9,13 @@
 - profile_picture (프로필사진링크) :  VARCHAR(100)
 ***
 **그룹** team table
-- **team_ID** (그룹ID) :  VARCHAR(16) NOT NULL
+- **team_ID** (그룹ID) :  VARCHAR(32) NOT NULL
 - team_name (그룹명) :  VARCHAR(32) NOT NULL
 ***
 **채팅방** chat_room table
-- **chat_room_ID** (채팅방ID) :  VARCHAR(16) NOT NULL
+- **chat_room_ID** (채팅방ID) :  VARCHAR(32) NOT NULL
 - chat_room_name (채팅방명) :  VARCHAR(32) NOT NULL
+- ~ participate_chat_room_ID (소속 그룹 ID) : VARCHAR(32) NOT NULL
 ***
 **공지** notice table
 - **notice_ID** (공지ID) : VARCHAR(32) NOT NULL
@@ -40,7 +41,7 @@
 - ~ vote_item_vote_ID (투표 항목이 속한 투표 ID)
 ***
 **그룹일정** schedule table
-- **schedule_ID** (그룹일정 ID) : VARCHAR(16) NOT NULL
+- **schedule_ID** (그룹일정 ID) : VARCHAR(32) NOT NULL
 - schedule_date (날짜) : DATETIME NOT NULL
 - schedule_title (일정 제목) : VARCHAR(45) NOT NULL
 - schedule_contents (일정 내용) : VARCHAR(255) NOT NULL
@@ -48,9 +49,8 @@
 ***
 **소속그룹** participate_client_team table (관계 테이블)
 - ~ participate_client_ID (소속 회원 ID) : VARCHAR(16) NOT NULL
-- ~ participate_team_ID (해당 그룹 ID) : VARCHAR(16) NOT NULL
+- ~ participate_team_ID (해당 그룹 ID) : VARCHAR(32) NOT NULL
 ***
-**소속채팅방** team_chat_room table (관계 테이블) // 삼원관계
+**소속채팅방** participate_client_chat_room table (관계 테이블)
 - ~ participate_client_ID (소속 회원 ID) : VARCHAR(16) NOT NULL
-- ~ participate_team_ID (해당 그룹 ID) : VARCHAR(16) NOT NULL
-- ~ team_chat_room_ID (해당 그룹에 속한 채팅방 ID) : VARCHAR(16) NOT NULL
+- ~ participate_chat_room_ID (해당 채팅방 ID) : VARCHAR(32) NOT NULL
