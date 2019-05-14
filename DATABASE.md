@@ -15,7 +15,7 @@
 **채팅방** chat_room table
 - **chat_room_ID** (채팅방ID) :  VARCHAR(32) NOT NULL
 - chat_room_name (채팅방명) :  VARCHAR(32) NOT NULL
-- ~ participate_chat_room_ID (소속 그룹 ID) : VARCHAR(32) NOT NULL
+- ~ participate_team_ID (소속 그룹 ID) : VARCHAR(32) NOT NULL
 ***
 **공지** notice table
 - **notice_ID** (공지ID) : VARCHAR(32) NOT NULL
