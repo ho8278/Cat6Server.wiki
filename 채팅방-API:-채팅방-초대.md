@@ -1,6 +1,6 @@
 
 - 그룹 초대
-  - Comment: 파라매터로 전달 받은  client_ID, chat_room_ID 로 그룹 초대
+  - Comment: 파라매터로 전달 받은  client_ID, chat_room_ID 로 채팅방 초대
  - URL:
       - /inviteChatRoom?client_ID=client_ID&chat_room_ID=chat_room_ID
   - Method: Post
