@@ -11,3 +11,17 @@
   - Body:
       - file: form-data
   - Result:
+```
+{
+	"data": [
+		{
+			"fileName": String,
+			"fileDownloadUri": String,
+			"fileType": String,
+                        "size": int
+		}
+	]
+}
+
+Fail
+```
