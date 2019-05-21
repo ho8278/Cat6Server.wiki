@@ -1,0 +1,13 @@
+- 회원 정보 수정
+  - Comment: 파라매터로 전달 받은 정보로 현재 로그인 중인 회원 정보 수정
+ - URL:
+      - /updateClient?client_password=client_password&client_name=client_name&client_nickname=client_nickname&profile_picture=profile_picture
+  - Method: Post
+  - Parameter: 
+    - Required:
+      - client_password: String,
+      - client_name: String,
+      - client_nickname: String,
+      - profile_picture: String
+    - Optional:
+  - Result:
