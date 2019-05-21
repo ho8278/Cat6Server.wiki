@@ -1,7 +1,7 @@
 - 파일 조회
-  - Comment: 파라매터로 전달 받은  chat_room_ID 로 해당 채팅방의 파일 조회
+  - Comment: 파라매터로 전달 받은  team_ID 로 해당 그룹의 파일 조회
  - URL:
-      - /viewFiles?chat_room_ID=chat_room_ID
+      - /viewFiles?team_ID=team_ID
   - Method: GET
   - Parameter: 
     - Required:
@@ -13,9 +13,8 @@
 	"result": 200,
 	"data": [
 		{
-			"file_link": String,
 			"file_name": String,
-			"file_chat_room_ID": String
+			"file_team_ID": String
 		}
 	]
 }
