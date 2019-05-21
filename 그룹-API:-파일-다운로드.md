@@ -1,5 +1,5 @@
 - 파일 다운로드
-  - Comment: 파라매터로 전달 받은 정보로 해당 그룹에 파일 등록
+  - Comment: 파라매터로 전달 받은 정보로 파일 다운로드
  - URL:
       - /downloadFile?{fileName:.+}
   - Method: GET
