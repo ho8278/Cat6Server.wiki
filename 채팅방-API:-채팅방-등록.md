@@ -10,3 +10,8 @@
       - team_ID: String //해당하는 그룹의 ID
     - Optional:
   - Result:
+```
+{
+        chat_room_ID: String
+}
+```
