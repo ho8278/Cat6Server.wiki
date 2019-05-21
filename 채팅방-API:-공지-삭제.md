@@ -1,0 +1,9 @@
+ - Comment: 파라매터로 전달 받은 chat_room_ID 로 해당 채팅방의 공지 삭제
+ - URL:
+      - /notice?chat_room_ID=chat_room_ID
+  - Method: DELETE
+  - Parameter:
+    - Required:
+      - chat_room_ID: String
+    - Optional:
+  - Result:
