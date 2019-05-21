@@ -15,7 +15,7 @@
 	"data": [
 		{
 			"client_ID": String,
-			"client_password": String,
+			"client_password": null,
 			"client_name": String,
                         "client_nickname": String,
                         "profile_picture": String
