@@ -1,0 +1,11 @@
+- 공지 등록
+  - Comment: 파라매터로 전달 받은 정보로 해당 채팅방에 공지 등록(ID는 자동 생성)
+ - URL:
+      - /notice?notice_contents=notice_contents&chat_room_ID=chat_room_ID
+  - Method: Post
+  - Parameter: 
+    - Required:
+      - notice_contents: String
+      - chat_room_ID: String
+    - Optional:
+  - Result:
