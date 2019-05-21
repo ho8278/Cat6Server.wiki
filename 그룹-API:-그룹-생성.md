@@ -9,3 +9,8 @@
       - team_name: String
     - Optional:
   - Result:
+```
+{
+        team_ID: String
+}
+```
