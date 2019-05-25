@@ -10,6 +10,19 @@
   - Result:
 ```
 {
-        vote_item_ID: String
+	"result": 200,
+	"data": [
+		{
+			"vote_ID": String,
+                        "vote_title": String
+                        "vote_start_date": String
+                        "vote_end_date": String
+                        "vote_duplicate": String
+                        "vote_chat_room_ID": String
+		}
+	]
 }
+
+Fail
+        "result": 100
 ```
