@@ -5,7 +5,7 @@
   - Method: GET
   - Parameter: 
     - Required:
-      - chat_room_ID: String
+      - team_ID: String
     - Optional:
   - Result:
 ```
